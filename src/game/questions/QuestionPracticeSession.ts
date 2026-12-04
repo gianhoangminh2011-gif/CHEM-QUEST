@@ -50,7 +50,7 @@ export function createPracticeSessionFromRepository<TPayload>(
     if (!repository.has(questionId)) {
       return {
         status: 'question_not_found',
-        questionId,
+        questionId,questionname
       };
     }
   }
